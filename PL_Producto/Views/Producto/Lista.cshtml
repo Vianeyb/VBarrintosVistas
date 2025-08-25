@@ -1,0 +1,44 @@
+﻿
+@{
+    ViewBag.Title = "Lista";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container">
+    <h2>Lista</h2>
+    <div class="row">
+        <h4>Gestor de Tareas</h4>
+    </div>
+    <div class="row">
+        <div class="col">
+            <input id="taskInput" type="text" placeholder="Escribe una tarea..." />
+            <button id="addTaskBtn" onclick="Agregar(this)">Agregar </button>
+
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col">
+            <lu id="lista">
+                <li>Tarea de ejemplo <button class="markBtn">✔</button> <button class="deleteBtn">🗑</button></li>
+            </lu>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class=" col">
+            <button id="highlightBtn">Resaltar primera tarea</button>
+            <button id="clearBtn">Eliminar todas</button>
+        </div>
+    </div>
+
+</div>
+
+
+
+<script src="~/Scripts/jquery-3.7.0.js"></script>
+<script src="~/Scripts/Lista/Listas.js">
+</script>
+
+
+
